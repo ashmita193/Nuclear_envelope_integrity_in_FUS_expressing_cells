@@ -86,4 +86,82 @@ Drosophila-FUS-NMD-mechanisms/
 │
 ├── computational_analysis/
 │   ├── data/
-│   │  
+│   │
+│   │   ├── raw/
+│   │   └── processed/
+│   │
+│   ├── scripts/
+│   │   ├── merge_FUS_interactome.py
+│   │   ├── clean_data.py
+│   │   ├── go_annotation.py
+│   │   └── scrap.py
+│   │
+│   ├── figures/
+│   │   └── nuclear_envelope_candidate_heatmap.png
+│   │
+│   ├── results/
+│   │   └── heatmap/
+│   │
+│   ├── computational_suite/
+│   ├── METHODS.md
+│   └── README.md
+│
+└── LICENSE
+
+Computational Tools and Resources
+
+The computational analyses were performed using:
+
+Python
+
+Pandas
+
+NumPy
+
+Matplotlib
+
+SciPy
+
+Scikit-learn
+
+UniProt REST API
+
+Gene Ontology
+
+Reproducibility
+
+The computational scripts, input datasets, processed datasets, quality-control reports and generated figures are provided in the computational analysis directory.
+
+The exploratory modelling suite includes its own execution script and input dataset.
+
+Some scripts contain machine-specific file paths and may require path configuration before execution.
+
+The nuclear envelope heatmap values included in the repository are transcribed from the final figure. The original candidate-level table and plotting script are still required for complete independent reproduction of that specific figure.
+
+Scientific Considerations
+
+APEX2 proximity labelling identifies proteins in the vicinity of the bait protein and does not necessarily establish direct physical interactions.
+
+LFQ means are descriptive abundance summaries and should not be interpreted as independent statistical tests.
+
+Gene Ontology keyword-based classification is used for annotation and candidate identification, not as a substitute for formal enrichment analysis.
+
+Computationally prioritised candidates require experimental validation.
+
+References and Data Sources
+
+Supplementary Table 1: Quantitative proteomics protein-group dataset (mmc1.xlsx).
+
+Supplementary Table 2: Differential enrichment dataset (mmc2.xlsx).
+
+UniProt: https://www.uniprot.org/
+
+Gene Ontology: https://geneontology.org/
+
+Raices et al. (2012): Nuclear pore architecture schematic referenced in the nuclear envelope figure.
+
+Full bibliographic details of the primary proteomics study should be added alongside the supplementary datasets.
+
+Project: Investigating FUS-Mediated Neurotoxicity and Nuclear Envelope Dysfunction in Drosophila
+
+Research focus: FUS-P525L, proteomics, nuclear envelope integrity and computational candidate prioritisation.
